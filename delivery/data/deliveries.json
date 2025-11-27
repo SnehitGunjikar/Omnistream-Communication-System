@@ -1,0 +1,18 @@
+[
+  {
+    "channel": "email",
+    "to": "demo@example.com",
+    "body": "Human check",
+    "status": "delivered",
+    "attempts": 2,
+    "traceId": "0d3b25df-70c5-4ae8-aeec-690fabeb7461"
+  },
+  {
+    "channel": "email",
+    "to": "u5ssww236jer@example.com",
+    "body": "Hello from router!",
+    "status": "delivered",
+    "attempts": 1,
+    "traceId": "e0f550d2-c365-4f7b-8a94-9b8efd8ca7cb"
+  }
+]

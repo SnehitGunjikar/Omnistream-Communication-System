@@ -1,0 +1,44 @@
+{
+  "info": {
+    "name": "Communication Aggregator",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Router: POST /api/messages (email)",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"channel\": \"email\",\n  \"to\": \"test@example.com\",\n  \"body\": \"Hello via Email\"\n}" },
+        "url": { "raw": "http://localhost:3000/api/messages", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","messages"] }
+      }
+    },
+    {
+      "name": "Router: POST /api/messages (sms)",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"channel\": \"sms\",\n  \"to\": \"+911234567890\",\n  \"body\": \"Hello, this is an SMS test!\"\n}" },
+        "url": { "raw": "http://localhost:3000/api/messages", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","messages"] }
+      }
+    },
+    {
+      "name": "Router: POST /api/messages (whatsapp)",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"channel\": \"whatsapp\",\n  \"to\": \"+911234567890\",\n  \"body\": \"Hello via WhatsApp\"\n}" },
+        "url": { "raw": "http://localhost:3000/api/messages", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","messages"] }
+      }
+    },
+    {
+      "name": "Logging: POST /logs",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"traceId\": \"test\",\n  \"span\": \"probe\",\n  \"message\": \"probe\"\n}" },
+        "url": { "raw": "http://localhost:3002/logs", "protocol": "http", "host": ["localhost"], "port": "3002", "path": ["logs"] }
+      }
+    }
+  ]
+}
